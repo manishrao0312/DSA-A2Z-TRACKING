@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0560-subarray-sum-equals-k) |
 | [1331-rank-transform-of-an-array](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1331-rank-transform-of-an-array) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0628-maximum-product-of-three-numbers) |
 | [1288-remove-covered-intervals](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1288-remove-covered-intervals) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0392-is-subsequence) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1358-number-of-substrings-containing-all-three-characters) |
