@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/0560-subarray-sum-equals-k) |
 | [1331-rank-transform-of-an-array](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2262-total-appeal-of-a-string](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/2262-total-appeal-of-a-string) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3312-sorted-gcd-pair-queries](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/3312-sorted-gcd-pair-queries) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1301-number-of-paths-with-max-score](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1301-number-of-paths-with-max-score) |
 | [1406-stone-game-iii](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1510-stone-game-iv) |
+| [2262-total-appeal-of-a-string](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/2262-total-appeal-of-a-string) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1768-merge-strings-alternately](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1768-merge-strings-alternately) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2262-total-appeal-of-a-string](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/2262-total-appeal-of-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/manishrao0312/DSA-A2Z-TRACKING/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
